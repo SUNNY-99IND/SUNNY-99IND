@@ -1,21 +1,61 @@
-# 💫 About Me:
- I’m currently working on: Frontend projects using HTML, CSS, and JavaScript.<br> I’m looking to collaborate on: Beginner-friendly web development and frontend projects.<br> I’m looking for help with: Writing clean JavaScript and structuring real projects.<br> I’m currently learning: JavaScript fundamentals, APIs, and basic React.<br> Ask me about: JavaScript basics, DOM manipulation, and frontend projects.<br> Fun fact: I prefer building real projects over watching endless tutorials.
-
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sunny_hr19) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Sunny parjapati) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sunnyi13448d@gmail.com) 
-
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=SUNNY-99IND&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=SUNNY-99IND&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=SUNNY-99IND&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=SUNNY-99IND&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<h1 align="center">Hi, I'm Sunny 👋</h1>
+<h3 align="center">Full-Stack Developer | Building real, production-style projects</h3>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=SUNNY-99IND&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 🚀 About Me
+
+I'm a full-stack developer working across the entire stack — from designing database schemas to building APIs to shipping the UI that consumes them. I care more about building things that actually work end-to-end than following tutorials, which is why my projects tend to mirror real product workflows (auth, data modeling, business logic, and all).
+
+- 🔭 **Currently working on:** Full-stack applications with a Node.js/Express backend, both SQL (PostgreSQL + Prisma) and NoSQL (MongoDB) databases, and React/Next.js on the frontend
+- 🌱 **Currently deepening:** Authentication & authorization patterns (JWT, NextAuth), API design, and database-level constraints for real business rules
+- 🤝 **Open to collaborating on:** Full-stack web projects — especially ones with a real-world use case, not just CRUD demos
+- 💬 **Ask me about:** REST API design, PostgreSQL/Prisma schema design, JavaScript, React, or auth flows
+
+---
+
+### 🛠️ Tech Stack
+
+<p align="left">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
+
+---
+
+### 🎯 What I Bring to a Project
+
+- **Backend:** REST API design with Node.js/Express, database design across both PostgreSQL (with Prisma) and MongoDB, JWT-based authentication
+- **Frontend:** React and Next.js (App Router), building interfaces that reflect real application state and roles
+- **Practices:** Feature-branch workflows, PR-based development, security fundamentals (OWASP Top 10, auth vs. authorization)
+- **Mindset:** I default to shipping a working end-to-end slice before polishing — real constraints over perfect code on day one
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SUNNY-99IND&show_icons=true&theme=default" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SUNNY-99IND&theme=default" width="48%" />
+</p>
+
+---
+
+### 📫 Let's Connect
+
+Open to collaborating on full-stack projects, contributing to open source, or just talking through backend/API design decisions.
+
+<p align="left">
+  <a href="mailto:sunnyi13448d@gmail.com.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.[linkedin.com/in/your-linkedin](https://www.linkedin.com/in/sunny-verma-8bb23538a/)"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</p>
